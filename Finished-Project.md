@@ -1,2 +1,2 @@
 Video:
-![Video](https://youtu.be/RuDh0LOsw-U)
+https://youtu.be/RuDh0LOsw-U
