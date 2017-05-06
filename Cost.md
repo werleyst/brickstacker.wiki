@@ -7,4 +7,5 @@
 * Breadboard Jumper Wires - $5
 * Breadoard - $2
 * Speakers + Wire - $??
+* Total Cost - $216
 * Time Spent - ~20 hours
