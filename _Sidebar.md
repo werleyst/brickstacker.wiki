@@ -8,9 +8,9 @@
 
 ### [Cost](https://github.com/werleyst/brickstacker/wiki/Cost)
 
-### [References](https://github.com/werleyst/brickstacker/wiki/References)
-
 ### [Finished Project](https://github.com/werleyst/brickstacker/wiki/Finished-Project)
+
+### [References](https://github.com/werleyst/brickstacker/wiki/References)
 
 ### [Code for Mega](https://github.com/werleyst/brickstacker/tree/master/Working-Final-Matrix)
 
