@@ -15,3 +15,5 @@
 ### [Code for Mega](https://github.com/werleyst/brickstacker/tree/master/Working-Final-Matrix)
 
 ### [Code for Uno](https://github.com/werleyst/brickstacker/tree/master/Working-Final-Sound)
+
+### [Work Breakdown](https://github.com/werleyst/brickstacker/wiki/Work-Breakdown)
